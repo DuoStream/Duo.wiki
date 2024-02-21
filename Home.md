@@ -18,6 +18,6 @@ If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll
 _Patreon versions can be upgraded with GitHub versions without losing their benefits, essentially making them a one-time $10 purchase if you want them to be._
 
 ## Navigation 
-| **[Duo Overview](https://github.com/DuoStream/Duo/wiki/Duo-Overview)** | **[Setup Guide](https://github.com/DuoStream/Duo/wiki/Setup-Guide)** | **[Troubleshooting](https://github.com/DuoStream/Duo/wiki/Troubleshooting)**|**[Project and Community](https://github.com/DuoStream/Duo/wiki/Project-and-Community)**|
-|:-----:|:-----:|:-----:|:-----:|
-| Introducing Duo - what it does and where it came from.  | Step-by-step guide on how to get started with Duo. | Guide to troubleshooting Duo issues. | About the developers, community, and how to contribute. |
+| **[Setup Guide](https://github.com/DuoStream/Duo/wiki/Setup-Guide)** | **[Troubleshooting](https://github.com/DuoStream/Duo/wiki/Troubleshooting)**|**[Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues)**|
+|:-----:|:-----:|:-----:|
+| Step-by-step guide on how to get started with Duo. | Guide to troubleshooting Duo issues. | Known, unfixable, issues we really can't do much about. |
