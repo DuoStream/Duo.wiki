@@ -1,3 +1,33 @@
+## My instance won't start
+This can happen for a multitude of reasons.
+
+See the following list for some of the most common causes.
+
+### The chosen user's password is wrong or has expired
+This is by far the most common cause and easily remedied by resetting the user's password and correcting it in **Duo Manager**.
+
+### The chosen user is linked to a Microsoft account
+User accounts that have been linked to a Microsoft account tend to fail Network Level Authentication requests.
+
+Because of this, it is recommended to use a separate, dedicated, local user account for your Duo instance.
+
+To create one, follow these steps:
+1. Open the start menu, search for **Command Prompt**, right-click it, and click on **Run as administrator**.
+2. Execute the following commands, substituting **username** and **password** with your own values:
+```
+net user "username" "password" /add /passwordchg:no
+net localgroup administrators "username" /add
+```
+
+Once done, update your instance's **User Name** and **Password** in **Duo Manager**.
+
+### A group policy is forcing XDDM drivers for remote sessions
+Duo captures all of its video data via a custom WDDM driver.
+
+If a group policy forces XDDM drivers, that means Duo's monitor driver will never be able to load properly.
+
+To solve this issue, find the offending group policy and alter it to fit Duo's requirements.
+
 ## Gamepad input affects all instances
 This issue is usually caused by a faulty ViGEmBus installation.
 
