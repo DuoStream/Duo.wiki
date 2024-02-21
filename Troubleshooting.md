@@ -34,6 +34,14 @@ If a group policy forces XDDM drivers, that means Duo's monitor driver will neve
 
 To solve this issue, find the offending group policy and alter it to fit Duo's requirements.
 
+## My instance's display doesn't match my Moonlight settings
+This is a known remote display driver limitation on Windows 10, leaving you with two options:
+
+* You can either upgrade to Windows 11 23H2, which doesn't have this issue.
+* Or connect to your instance's Desktop via Moonlight, open the start menu, and **Sign Out** of your user profile.
+
+Doing so will restart the your instance, and its remote display driver, which, in turn, will apply your new display settings when it re-initializes.
+
 ## Some of my games don't run in full-screen mode
 According to Microsoft MSDN this is intentional behavior for DirectX applications inside remote sessions, leaving us with two options:
 * Run the game in borderless windowed mode (if available).
