@@ -10,6 +10,13 @@ If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll
 
 **Duo** does away with all of these issues by giving each user their own independent Desktop, essentially allowing multiple people to play games on a single computer at the same time without getting in each other's way.
 
+## Patreon version benefits
+* Access to more than one instance
+* Support for refresh rates > 30Hz
+* Support for HDR (on Windows 11 23H2 or newer)
+
+_Patreon versions can be upgraded with GitHub versions without losing their benefits, essentially making them a one-time $10 purchase if you want them to be._
+
 ## Navigation 
 | **[Duo Overview](https://github.com/DuoStream/Duo/wiki/Duo-Overview)** | **[Setup Guide](https://github.com/DuoStream/Duo/wiki/Setup-Guide)** | **[Troubleshooting](https://github.com/DuoStream/Duo/wiki/Troubleshooting)**|**[Project and Community](https://github.com/DuoStream/Duo/wiki/Project-and-Community)**|
 |:-----:|:-----:|:-----:|:-----:|
