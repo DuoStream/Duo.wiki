@@ -3,13 +3,6 @@
 
 _Immediate display configuration and HDR support are only available on Windows 11 23H2 or newer!_
 
-## Patreon version benefits
-* Access to more than one instance
-* Support for refresh rates > 30Hz
-* Support for HDR (on Windows 11 23H2 or newer)
-
-_Patreon versions can be upgraded with GitHub versions without losing their benefits, essentially making them a one-time $10 purchase if you want them to be._
-
 ## Quick Setup Instructions
 1. _Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) for gamepad support._
 2. Download either the [GitHub](https://github.com/DuoStream/Duo/raw/main/Duo.exe) or [Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993) version of Duo.
