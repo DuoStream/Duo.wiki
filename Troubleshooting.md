@@ -34,6 +34,11 @@ If a group policy forces XDDM drivers, that means Duo's monitor driver will neve
 
 To solve this issue, find the offending group policy and alter it to fit Duo's requirements.
 
+## Some of my games don't run in full-screen mode
+According to Microsoft MSDN this is intentional behavior for DirectX applications inside remote sessions, leaving us with two options:
+* Run the game in borderless windowed mode (if available).
+* Run the game in exclusive full-screen mode by translating DirectX to Vulkan via [DXVK](https://github.com/doitsujin/dxvk).
+
 ## Gamepad input affects all instances
 This issue is usually caused by a faulty ViGEmBus installation.
 
