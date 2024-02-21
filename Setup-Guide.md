@@ -11,16 +11,17 @@ _Immediate display configuration and HDR support are only available on Windows 1
 _Patreon versions can be upgraded with GitHub versions without losing their benefits, essentially making them a one-time $10 purchase if you want them to be._
 
 ## Quick Setup Instructions
-1. Download either the [GitHub](https://github.com/DuoStream/Duo/raw/main/Duo.exe) or [Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993) version of Duo.
-2. Should your browser give you a warning message, choose to **Keep the file anyway**.
-3. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
-4. After the setup finished, wait a minute for Windows' feature installer to catch up, then reboot your computer.
-5. Open the start menu, search for **Duo Manager**, execute it, and [create your first instance](#creating-instances).
-6. Click on the green play button to start Duo.
-7. Open Moonlight on your client device and wait for your instance to become visible.
-8. In **Duo Manager**, click on the **Open Web Admin Panel** button to open it in your default browser, then follow the on-screen instructions to set up and log into it.
-9. On your client device, tap your instance's icon in Moonlight to pair with it. You'll be given a 4-digit PIN, which you'll need in the next step.
-10. In your instance's **Web Admin Panel**, click on the **PIN** button, enter the 4-digit PIN from the previous step, then press the Enter key to confirm your input.
+1. Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) for gamepad support.
+2. Download either the [GitHub](https://github.com/DuoStream/Duo/raw/main/Duo.exe) or [Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993) version of Duo.
+3. Should your browser give you a warning message, choose to **Keep the file anyway**.
+4. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
+5. After the setup finished, wait a minute for Windows' feature installer to catch up, then reboot your computer.
+6. Open the start menu, search for **Duo Manager**, execute it, and [create your first instance](#creating-instances).
+7. Click on the green play button to start Duo.
+8. Open Moonlight on your client device and wait for your instance to become visible.
+9. In **Duo Manager**, click on the **Open Web Admin Panel** button to open it in your default browser, then follow the on-screen instructions to set up and log into it.
+10. On your client device, tap your instance's icon in Moonlight to pair with it. You'll be given a 4-digit PIN, which you'll need in the next step.
+11. In your instance's **Web Admin Panel**, click on the **PIN** button, enter the 4-digit PIN from the previous step, then press the Enter key to confirm your input.
 
 _At this point, your client is paired to your new instance, and you're ready to play games._
 
