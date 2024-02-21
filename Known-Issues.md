@@ -1,4 +1,4 @@
-## Some Antivirus software considers Duo malware
+## Antivirus False-Positives
 Duo performs several actions that Windows typically discourages.
 
 Consequently, many antivirus programs quickly raise concerns and require manual exclusion rules for Duo to function properly.
