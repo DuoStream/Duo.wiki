@@ -10,7 +10,7 @@ If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll
 
 **Duo** does away with all of these issues by giving each user their own independent Desktop, essentially allowing multiple people to play games on a single computer at the same time without getting in each other's way.
 
-## Patreon version benefits
+## Patreon-only benefits
 * Access to more than one instance
 * Support for refresh rates > 30Hz
 * Support for HDR (on Windows 11 23H2 or newer)
