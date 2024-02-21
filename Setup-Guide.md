@@ -11,7 +11,7 @@ _Immediate display configuration and HDR support are only available on Windows 1
 _Patreon versions can be upgraded with GitHub versions without losing their benefits, essentially making them a one-time $10 purchase if you want them to be._
 
 ## Quick Setup Instructions
-1. Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) for gamepad support.
+1. _Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) for gamepad support._
 2. Download either the [GitHub](https://github.com/DuoStream/Duo/raw/main/Duo.exe) or [Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993) version of Duo.
 3. Should your browser give you a warning message, choose to **Keep the file anyway**.
 4. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
