@@ -1,0 +1,10 @@
+## Some Antivirus software considers Duo malware
+Duo performs several actions that Windows typically discourages.
+
+Consequently, many antivirus programs quickly raise concerns and require manual exclusion rules for Duo to function properly.
+
+Here's a list of activities undertaken by Duo that might trigger suspicion from your antivirus software:
+- It adds selected local user accounts to the "Remote Desktop Users" group so they can be used as headless session logon accounts
+- It patches termsrv.dll (in RAM) to enable the possibility of running multiple concurrent active terminal sessions
+- It patches IddCx.dll & RdpIdd.dll (in RAM) to enable the possibility of capturing uncompressed SwapChain frames from remote terminal sessions
+- It initiates headless localhost RDP connections to prompt termsrv.dll to create a new remote terminal session
