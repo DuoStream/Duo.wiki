@@ -21,6 +21,12 @@ net localgroup administrators "username" /add
 
 Once done, update your instance's **User Name** and **Password** in **Duo Manager**.
 
+### Your rdpwrap.ini is outdated
+This can occur after Windows Update makes changes to termsrv.dll and can be fixed by following these steps:
+1. Open **File Explorer** and navigate to **C:\Program Files\RDP Wrapper**.
+2. Execute **RDP_CnC.exe** and click the **Update INI** button.
+3. Reboot your computer.
+
 ### A group policy is forcing XDDM drivers for remote sessions
 Duo captures all of its video data via a custom WDDM driver.
 
