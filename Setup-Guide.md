@@ -1,7 +1,7 @@
 ## Minimum Host PC requirements
 * Windows 10 21H2 or newer
 
-_Immediate display configuration and HDR support are only available on Windows 11 23H2 or newer!_
+_Immediate display configuration and HDR support (Patreon-only) are only available on Windows 11 23H2 or newer!_
 
 ## Quick Setup Instructions
 1. _Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) for gamepad support._
