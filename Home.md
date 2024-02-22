@@ -19,6 +19,7 @@ If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll
 ### [Patreon version](https://www.patreon.com/posts/duo-1-pc-users-89568993)
 * Allows you to run as many remote sessions as your hardware can handle (in addition to the host's physical session)
 * Supports refresh rates up to 500Hz (limited only by what your hardware encoder can handle)
+* Supports immediate display configuration changes (on Windows 11 23H2 or newer)
 * Supports HDR (on Windows 11 23H2 or newer)
 
 _Patreon versions can be upgraded with GitHub versions without losing their benefits, essentially making them a one-time $10 purchase if you want them to be._
