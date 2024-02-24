@@ -43,9 +43,10 @@ This is a known remote display driver limitation on Windows 10, leaving you with
 Doing so will restart the your instance, and its remote display driver, which, in turn, will apply your new display settings when it re-initializes.
 
 ## Some of my games don't run in full-screen mode
-According to Microsoft MSDN this is intentional behavior for DirectX applications inside remote sessions, leaving us with two options:
+According to Microsoft MSDN this is intentional behavior for DirectX applications inside remote sessions, leaving us with three options:
 * Run the game in borderless windowed mode (if available).
 * Run the game in exclusive full-screen mode by translating DirectX to Vulkan via [DXVK](https://github.com/doitsujin/dxvk).
+* Run the game in windowed mode and use [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming) to remove the window frame.
 
 ## Gamepad input affects all instances
 This issue is usually caused by a faulty ViGEmBus installation.
