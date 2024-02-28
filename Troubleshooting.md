@@ -4,7 +4,7 @@ This can happen for a multitude of reasons.
 See the following list for some of the most common causes.
 
 ### Memory integrity is enabled
-Duo patches RdpIdd.dll & IddCx.dll inside WUDFHost.exe to enable image capture in remote sessions, but WUDFHost.exe is considered a high-security process by Windows, and as such, is protected from out-of-process patching when **Memory integrity** is enabled.
+Duo patches **RdpIdd.dll** & **IddCx.dll** inside **WUDFHost.exe** to enable image capture in remote sessions, but WUDFHost.exe is considered a high-security process by Windows, and as such, is protected from out-of-process patching when **Memory integrity** is enabled.
 
 To disable **Memory integrity**, follow these steps:
 1. Open the start menu, search for **Core isolation**, and click on it.
