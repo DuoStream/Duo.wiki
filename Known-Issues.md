@@ -9,5 +9,12 @@ Here's a list of activities undertaken by Duo that might trigger suspicion from 
 - It disables **Memory integrity** and patches **IddCx.dll** & **RdpIdd.dll** (in RAM) to enable the possibility of capturing uncompressed SwapChain frames from remote terminal sessions
 - It initiates headless localhost RDP connections to prompt **termsrv.dll** to create new remote terminal sessions
 
+## Remote Audio driver limitations
+Duo uses a variety of Microsoft's own virtual device drivers to get things done.
+
+One of those drivers is Microsoft's remote audio driver, which, at the time of writing, only supports stereo audio.
+
+We're looking into potential alternatives, but for the time being this is the best Microsoft has on offer for remote sessions.
+
 ## Only 4 gamepads are supported (across all sessions)
 This is a [limitation of XInput](https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput#multiple-controllers), which becomes especially apparent when mixed with multiple concurrent sessions because they share a common XInput device pool.
