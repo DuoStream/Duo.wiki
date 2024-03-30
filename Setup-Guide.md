@@ -29,6 +29,13 @@ _If you're new to using Moonlight, now might be a good time to check their [Wiki
 5. Enter the chosen user's password into the **Password** text box.
 6. _Optional: Adjust other instance parameters as needed._
 
+## Using the Duo WebUI to start or stop instances
+By default Duo's WebUI listens on port **38299**, but this port can be changed in **Duo Manager's Global Settings**.
+
+It is suggested to bookmark the WebUI link on a companion device of choice for easy remote starting & stopping of instances.
+
+![WebUI screenshot](https://github.com/DuoStream/Duo/blob/main/Files/Wiki/Images/WebUI.png?raw=true)
+
 ## Setting up HDR on the Steam Deck OLED
 _HDR is only available on Windows 11 23H2 or newer, running the Patreon build of Duo!_
 
