@@ -13,7 +13,7 @@ _Immediate display configuration and HDR support (Patreon-only) are only availab
 7. For the initial set-up, make sure to toggle the instance's **Auto Start** setting.
 7. Click on the green play button to start Duo.
 8. Open Moonlight on your client device and wait for your instance to become visible.
-9. In **Duo Manager**, click on the **Open Web Admin Panel** button to open it in your default browser, then follow the on-screen instructions to set up and log into it.
+9. In **Duo Manager**, click on the instance's **Open Web User Interface** button to open it in your default browser, then follow the on-screen instructions to set up and log into it.
 10. On your client device, tap your instance's icon in Moonlight to pair with it. You'll be given a 4-digit PIN, which you'll need in the next step.
 11. In your instance's **Web Admin Panel**, click on the **PIN** button, enter the 4-digit PIN from the previous step, then press the Enter key to confirm your input.
 
