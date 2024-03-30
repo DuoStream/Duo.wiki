@@ -10,6 +10,7 @@ _Immediate display configuration and HDR support (Patreon-only) are only availab
 4. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
 5. After the setup finished, wait a minute for Windows' feature installer to catch up, then reboot your computer.
 6. Open the start menu, search for **Duo Manager**, execute it, and [create your first instance](#creating-instances).
+7. For the initial set-up, make sure to toggle the instance's **Auto Start** setting.
 7. Click on the green play button to start Duo.
 8. Open Moonlight on your client device and wait for your instance to become visible.
 9. In **Duo Manager**, click on the **Open Web Admin Panel** button to open it in your default browser, then follow the on-screen instructions to set up and log into it.
