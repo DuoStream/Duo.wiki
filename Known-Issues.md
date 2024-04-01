@@ -8,6 +8,9 @@ Here's a list of activities undertaken by Duo that might trigger suspicion from 
 - It patches **termsrv.dll** (in RAM) to enable the possibility of running multiple concurrent active terminal sessions
 - It disables **Memory integrity** and patches **IddCx.dll** & **RdpIdd.dll** (in RAM) to enable the possibility of capturing uncompressed SwapChain frames from remote terminal sessions
 - It initiates headless localhost RDP connections to prompt **termsrv.dll** to create new remote terminal sessions
+- It reads driver and instance configuration data from the registry
+
+That last point seems to be something that upsets Kaspersky & ZoneAlarm especially, and there really isn't much that can be done about it either with the ever-moving goalpost of heuristic Antivirus software.
 
 ## Remote Audio driver limitations
 Duo uses a variety of Microsoft's own virtual device drivers to get things done.
