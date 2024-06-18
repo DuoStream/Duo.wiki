@@ -39,9 +39,7 @@ It is suggested to bookmark the WebUI link on a companion device of choice for e
 ## Setting up HDR on the Steam Deck OLED
 _HDR is only available on Windows 11 23H2 or newer, running the Patreon build of Duo!_
 
-1. Install the latest [Moonlight nightly build](https://github.com/FrogTheFrog/com.moonlight_stream.Moonlight) on your Steam Deck OLED.
+1. Install the latest [Moonlight Flatpak](https://flathub.org/apps/com.moonlight_stream.Moonlight) on your Steam Deck OLED.
 2. Add Moonlight as a non-Steam game on your Steam Deck OLED.
-3. _Optional: Install [Decky](https://github.com/SteamDeckHomebrew/decky-loader) and the [Reshadeck](https://github.com/safijari/Reshadeck) plugin on your Steam Deck OLED._
-4. _Optional: Save this [corrective shader](https://github.com/DuoStream/Duo/raw/main/Files/Wiki/Shaders/ImageAdjustment.fx) into your Steam Deck OLED's **~/.local/share/gamescope/reshade/Shaders** folder and enable it in Reshadeck to fix a known [black level issue](https://github.com/moonlight-stream/moonlight-qt/issues/1117)._
-5. If you haven't already, [create a new instance](#creating-instances) in Duo Manager with a minimum luminance of 0 nits, a full-frame maximum luminance of 1000 nits, and a maximum luminance of 1000 nits, then restart Duo.
-6. Start Moonlight on your Steam Deck OLED in game mode, enable HDR in the settings, and pair it to your Duo instance by entering the pairing PIN via its Sunshine web admin panel.
+3. If you haven't already, [create a new instance](#creating-instances) in Duo Manager with a minimum luminance of 0 nits, a full-frame maximum luminance of 1000 nits, and a maximum luminance of 1000 nits, then restart Duo.
+4. Start Moonlight on your Steam Deck OLED in game mode, enable HDR in the settings, and pair it to your Duo instance by entering the pairing PIN via its Sunshine web admin panel.
