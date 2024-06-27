@@ -3,13 +3,8 @@ This can happen for a multitude of reasons.
 
 See the following list for some of the most common causes.
 
-### Memory integrity is enabled
-Duo patches **RdpIdd.dll** & **IddCx.dll** inside **WUDFHost.exe** to enable image capture in remote sessions, but WUDFHost.exe is considered a high-security process by Windows, and as such, is protected from out-of-process patching when **Memory integrity** is enabled.
-
-To disable **Memory integrity**, follow these steps:
-1. Open the start menu, search for **Core isolation**, and click on it.
-2. Toggle **Memory integrity** from **On** to **Off**.
-3. Reboot your computer.
+### The chosen user has no password assigned
+Duo doesn't support password-less user accounts.
 
 ### The chosen user's password is wrong or has expired
 This is by far the most common cause and easily remedied by resetting the user's password and correcting it in **Duo Manager**.
@@ -29,12 +24,8 @@ net localgroup administrators "username" /add
 
 Once done, update your instance's **User Name** and **Password** in **Duo Manager**.
 
-### Your RdpWrap.ini is outdated
-This can occur after Windows Update makes changes to **termsrv.dll**.
-
-You can verify that this is the cause of your problem by checking your system's **Application Event Log** for **termsrv.dll**-related error messages.
-
-This issue usually solves itself as Duo's **RdpWrap.ini auto-update system** updates the local copy of **RdpWrap.ini** on a regular basis.
+### NTLM has been disabled
+Duo doesn't support authentication via Kerberos.
 
 ### A group policy is forcing XDDM drivers for remote sessions
 Duo captures all of its video data via a custom WDDM driver.
