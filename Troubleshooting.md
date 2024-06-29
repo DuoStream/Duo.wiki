@@ -6,6 +6,9 @@ See the following list for some of the most common causes.
 ### The chosen user has no password assigned
 Duo doesn't support password-less user accounts.
 
+### The chosen user's password doesn't satisfy the local password policy
+The chosen user's password must comply with the host computer's local [password policy](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/password-policy).
+
 ### The chosen user's password is wrong or has expired
 This is by far the most common cause and easily remedied by resetting the user's password and correcting it in **Duo Manager**.
 
