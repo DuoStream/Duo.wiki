@@ -1,7 +1,10 @@
 ## Minimum Host PC requirements
-* Windows 10 21H2 or newer
+* Windows 10 21H2
 
-_Immediate display configuration and HDR support (Patreon-only) are only available on Windows 11 23H2 or newer!_
+## Recommended Host PC requirements
+* Windows 11 23H2+
+
+_Immediate display configuration, HDR and Sandbox support (Patreon-only) are only available on Windows 11 23H2+!_
 
 ## Quick Setup Instructions
 1. _Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe) for gamepad support._
@@ -28,6 +31,21 @@ _If you're new to using Moonlight, now might be a good time to check their [Wiki
 4. Choose a local user account from the **User Name** list.
 5. Enter the chosen user's password into the **Password** text box.
 6. _Optional: Adjust other instance parameters as needed._
+
+## Sandboxing instances
+If you're using the Patreon build of Duo on Windows 11 version 23H2 or later, you'll notice a new instance setting called **Run in Sandbox**.
+
+Enabling this option will fully isolate the instance from your host system by running it within the [Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview).
+
+This feature is particularly useful for dual-boxing certain games, enhancing gamepad isolation, or allowing less tech-savvy friends to access a gaming environment without the risk of them inadvertently affecting your host system.
+
+By default, the instance user's home folder will be accessible, allowing you to transfer documents and save games between the Sandbox and the host system.
+
+Additional folders can be shared with the Sandbox by explicitly adding them via the **Shared Folders** option in **Global Settings**.
+
+You can also adjust the amount of **Assigned RAM** for the Sandbox there.
+
+For further customization, you can place a PowerShell script named **customize.ps1** in **C:\Program Files\Duo\assets\sandbox** which will get executed during Sandbox initialization.
 
 ## Using the Duo WebUI to start or stop instances
 By default Duo's WebUI listens on port **38299**, but this port can be changed in **Duo Manager's Global Settings**.
