@@ -62,4 +62,4 @@ To fix it, follow these steps:
 5. Click the **Uninstall** button.
 6. Repeat steps 3-5 until all instances of **Nefarius Virtual Gamepad Emulation Bus** are gone.
 7. Right-click the start menu, click on **Installed apps**, uninstall the **ViGEm Bus Driver**, and reboot your computer.
-8. Download a fresh copy of [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe), install it, and reboot your computer.
+8. Reinstall ViGEmBus. A copy of its installer can be found in **C:\Program Files\Duo\assets\sandbox**.
