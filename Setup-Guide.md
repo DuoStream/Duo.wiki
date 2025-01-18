@@ -47,6 +47,10 @@ You can also adjust the amount of **Assigned RAM** for the Sandbox there.
 
 For further customization, you can place a PowerShell script named **customize.ps1** in **C:\Program Files\Duo\assets\sandbox** which will get executed during Sandbox initialization.
 
+Sandboxed instances will, by default, reset on shutdown, unless the global **Persistent Storage** setting has been toggled on.
+
+This setting is experimental and can result in loss of data after certain Windows Updates.
+
 ## Using the Duo WebUI to start or stop instances
 By default Duo's WebUI listens on port **38299**, but this port can be changed in **Duo Manager's Global Settings**.
 
