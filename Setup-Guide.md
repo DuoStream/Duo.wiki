@@ -39,7 +39,7 @@ Enabling this option will fully isolate the instance from your host system by ru
 
 This feature is particularly useful for dual-boxing certain games, enhancing gamepad isolation, or allowing less tech-savvy friends to access a gaming environment without the risk of them inadvertently affecting your host system.
 
-By default, the instance user's home folder will be accessible, allowing you to transfer documents and save games between the Sandbox and the host system.
+By default, the instance user's Steam library, Epic Games library, and home folder will be accessible, allowing you to transfer documents and save games between the Sandbox and the host system without the need for duplicated files.
 
 Additional folders can be shared with the Sandbox by explicitly adding them via the **Shared Folders** option in **Global Settings**.
 
