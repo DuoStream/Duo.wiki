@@ -40,9 +40,6 @@ To solve this issue, find the offending group policy and alter it to fit Duo's r
 ### The graphic card drivers are broken
 Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
 
-### The instance is sandboxed and the host computer isn't connected to a physical network
-Microsoft Windows' built-in port-forwarding support only kicks in once the host has been connected to a physical network, essentially preventing us from accessing sandboxed instances via the host's 127.0.0.X localhost IP range before a physical connection has been established.
-
 ## My instance's display doesn't match my Moonlight settings
 This is a known remote display driver limitation on Windows 10, leaving you with two options:
 
