@@ -37,6 +37,12 @@ If a group policy forces XDDM drivers, that means Duo's monitor driver will neve
 
 To solve this issue, find the offending group policy and alter it to fit Duo's requirements.
 
+### The graphic card drivers are broken
+Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
+
+### The instance is sandboxed and the host computer isn't connected to a physical network
+Microsoft Windows' built-in port-forwarding support only kicks in once the host has been connected to a physical network, essentially preventing us from accessing sandboxed instances via the host's 127.0.0.X localhost IP range before a physical connection has been established.
+
 ## My instance's display doesn't match my Moonlight settings
 This is a known remote display driver limitation on Windows 10, leaving you with two options:
 
@@ -63,3 +69,10 @@ To fix it, follow these steps:
 6. Repeat steps 3-5 until all instances of **Nefarius Virtual Gamepad Emulation Bus** are gone.
 7. Right-click the start menu, click on **Installed apps**, uninstall the **ViGEm Bus Driver**, and reboot your computer.
 8. Reinstall ViGEmBus. A copy of its installer can be found in **C:\Program Files\Duo\assets\sandbox**.
+
+## My sandboxed instances don't show up in Moonlight
+Sunshine and Moonlight find each other via mDNS, a protocol that can't be routed beyond subnet boundaries.
+
+This means that sandboxed instances need to be manually added to Moonlight to get picked up properly.
+
+The required Moonlight connection URI can be copied from the instance's **Moonlight URI** field found inside the **Duo Manager**.
