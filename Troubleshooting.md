@@ -40,6 +40,9 @@ To solve this issue, find the offending group policy and alter it to fit Duo's r
 ### The graphic card drivers are broken
 Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
 
+### The instance is sandboxed but the Windows Sandbox installation is broken
+Duo uses the Windows Sandbox for sandboxing, which means that broken Windows Sandbox installs will also render sandboxed Duo instances broken.
+
 ## My instance's display doesn't match my Moonlight settings
 This is a known remote display driver limitation on Windows 10, leaving you with two options:
 
