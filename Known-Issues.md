@@ -8,6 +8,8 @@ Here's a list of activities undertaken by Duo that might trigger suspicion from 
 - It patches **termsrv.dll** (in RAM) to enable the possibility of running multiple concurrent active terminal sessions
 - It patches **IddCx.dll** & **RdpIdd.dll** (in RAM) to enable the capture of uncompressed SwapChain frames from remote terminal sessions
 - It initiates headless localhost RDP connections to prompt **termsrv.dll** to create new remote terminal sessions
+- It disables the **BluetoothUserService** of spawned sessions to prevent unwanted Bluetooth stack resets
+- It sandboxes Steam's CEF cache and global objects to allow for multiple instances of Steam to co-exist
 - It reads instance configuration data from the registry
 
 There really isn't much that can be done about it either with the ever-moving goalpost of heuristic Antivirus software.
@@ -25,13 +27,13 @@ This is a [limitation of XInput](https://learn.microsoft.com/en-us/windows/win32
 Instances that have the **Run in Sandbox** option checked get their own XInput device pool, allowing access to an additional pool of 4 XInput gamepads if necessary.
 
 ## Host-connected gamepads may bleed across native sessions or not function at all
-Duo's gamepad isolation mechanism leverages a Windows device enumeration loophole to confine devices to their respective sessions. The process involves:
+Duo's gamepad isolation mechanism leverages a sparsely documented Windows device property to confine devices to their respective sessions. The process involves:
 1. Identifying the device's HID input device node.
 2. Locating all device nodes within the same device container group.
 3. Setting the [Session ID property](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/devpkey-device-sessionid) for these device nodes, making them invisible to all sessions except their own.
 4. Disabling and re-enabling the device nodes to prompt Windows to re-enumerate the device, cutting off already running processes from the device.
 
-This method is effective for most devices except XInput or Bluetooth-connected gamepads, which cannot be disabled in software without rebooting the host system. Consequently, re-enumeration of these devices is impossible without physically disconnecting and reconnecting them.
+This method is effective for most devices except XInput gamepads, which cannot be disabled in software without rebooting the host system. Consequently, re-enumeration of these devices is impossible without physically disconnecting and reconnecting them.
 
 From a user perspective, this means the gamepad remains visible to processes that were initiated before the device was connected to the host. Processes started after the device connection will not detect the gamepad, functioning as intended.
 
