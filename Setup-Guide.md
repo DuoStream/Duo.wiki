@@ -43,6 +43,7 @@ _If you're new to using Moonlight, now might be a good time to check their [Wiki
 4. Enter the chosen user's password into the **Password** text box.
 > ![Password Box screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PasswordBox.png)
 5. _Optional: Adjust other instance parameters as needed._
+> ![Instance Settings screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/InstanceSettings.png)
 
 ## Sandboxing instances
 If you've enabled Patreon benefits on Windows 11 version 23H2 or later, you'll notice a new instance setting called **Run in Sandbox**.
