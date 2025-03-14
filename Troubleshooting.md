@@ -6,6 +6,8 @@ See the following list for some of the most common causes.
 ### The chosen user has no password assigned
 Duo doesn't support password-less user accounts.
 
+This is a hard requirement of **Network Level Authentication**.
+
 ### The chosen user's password doesn't satisfy the local password policy
 The chosen user's password must comply with the host computer's local [password policy](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/password-policy).
 
@@ -13,9 +15,9 @@ The chosen user's password must comply with the host computer's local [password 
 This is by far the most common cause and easily remedied by resetting the user's password and correcting it in **Duo Manager**.
 
 ### The chosen user is linked to a Microsoft account
-User accounts that have been linked to a Microsoft account tend to fail Network Level Authentication requests.
+User accounts that have been linked to a Microsoft account tend to fail **Network Level Authentication** requests.
 
-Because of this, it is recommended to use a separate, dedicated, local user account for your Duo instance.
+Because of this, it is recommended, but not required, to use a separate, dedicated, local user account for your Duo instance.
 
 To create one, follow these steps:
 1. Open the start menu, search for **Command Prompt**, right-click it, and click on **Run as administrator**.
@@ -41,7 +43,7 @@ To solve this issue, find the offending group policy and alter it to fit Duo's r
 Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
 
 ### The instance is sandboxed but the Windows Sandbox installation is broken
-Duo uses the Windows Sandbox for sandboxing, which means that broken Windows Sandbox installs will also render sandboxed Duo instances broken.
+Duo uses the **Windows Sandbox** for sandboxing, which means that broken Windows Sandbox installs will also render sandboxed Duo instances broken.
 
 ## My instance's display doesn't match my Moonlight settings
 This is a known remote display driver limitation on Windows 10, leaving you with two options:
@@ -73,6 +75,8 @@ To fix it, follow these steps:
 ## My sandboxed instances don't show up in Moonlight
 Sunshine and Moonlight find each other via mDNS, a protocol that can't be routed beyond subnet boundaries.
 
-This means that sandboxed instances need to be manually added to Moonlight to get picked up properly.
+This means that sandboxed instances need to be manually added to Moonlight to get picked up properly:
 
-The required Moonlight connection URI can be copied from the instance's **Moonlight URI** field found inside the **Duo Manager**.
+1. Open **Duo Manager**.
+2. Navigate to your instance.
+3. Click on your instance's **Pair New Client** button and follow the on-screen instructions to pair with your sandboxed instance.
