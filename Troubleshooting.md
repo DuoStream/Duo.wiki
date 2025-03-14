@@ -78,5 +78,10 @@ Sunshine and Moonlight find each other via mDNS, a protocol that can't be routed
 This means that sandboxed instances need to be manually added to Moonlight to get picked up properly:
 
 1. Open **Duo Manager**.
+> ![Duo Manager Start Menu screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoManagerStartMenu.png)
 2. Navigate to your instance.
-3. Click on your instance's **Pair New Client** button and follow the on-screen instructions to pair with your sandboxed instance.
+> ![Instance Navigation Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/InstanceNavigationButton.png)
+3. Click on your instance's **Pair New Client** button.
+> ![Pair New Client Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PairNewClientButton.png)
+4. Follow the on-screen instructions to pair with your sandboxed instance.
+> ![Pair Instructions screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PairInstructions.png)
