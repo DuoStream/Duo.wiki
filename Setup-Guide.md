@@ -10,6 +10,7 @@ _Immediate display configuration, HDR and Sandbox support (Patreon-only) are onl
 1. Download Duo, either from [GitHub](https://github.com/DuoStream/Duo/releases/latest) or [Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993).
 2. Should your browser give you a warning message, choose to **Keep the file anyway**.
 3. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
+> ![Explorer screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoExplorer.png)
 4. _Optional: Install **ViGEmBus** from **C:\Program Files\Duo\assets\sandbox\ViGEmBus_1.22.0_x64_x86_arm64.exe** for gamepad support._
 > ![Explorer screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ViGEmBusExplorer.png)
 5. Open the start menu, search for **Duo Manager** and execute it.
@@ -18,10 +19,15 @@ _Immediate display configuration, HDR and Sandbox support (Patreon-only) are onl
 > ![Unlock Benefits Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/UnlockPatreonBenefitsButton.png)
 7. [Create your first instance](#creating-instances).
 8. To make the initial set-up easier, toggle the instance's **Auto Start** setting.
+> ![Start with service toggle screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/StartWithServiceToggle.png)
 9. Click on the **Start** button in the left pane to start Duo.
+> ![Start Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/StartButton.png)
 10. Navigate to your instance via the left pane.
+> ![Instance Navigation Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/InstanceNavigationButton.png)
 11. Wait for the **Pair New Client** button to light up, and click on it.
+> ![Pair New Client Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PairNewClientButton.png)
 12. Follow the on-screen-instructions to pair your Moonlight client.
+> ![Pair Instructions screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PairInstructions.png)
 
 _At this point, your client is paired to your new instance, and you're ready to play games._
 
@@ -29,6 +35,7 @@ _If you're new to using Moonlight, now might be a good time to check their [Wiki
 
 ## Creating instances
 1. Open the start menu, search for **Duo Manager** and execute it if you haven't already.
+> ![Start Menu screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoManagerStartMenu.png)
 2. Click on the **New** button in the left pane and follow the on-screen-instructions to create a new instance.
 3. Choose a local user account from the **User Name** list.
 4. Enter the chosen user's password into the **Password** text box.
