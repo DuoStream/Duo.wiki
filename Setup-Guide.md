@@ -11,11 +11,13 @@ _Immediate display configuration, HDR and Sandbox support (Patreon-only) are onl
 2. Should your browser give you a warning message, choose to **Keep the file anyway**.
 3. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
 4. _Optional: Install **ViGEmBus** from **C:\Program Files\Duo\assets\sandbox\ViGEmBus_1.22.0_x64_x86_arm64.exe** for gamepad support._
+> ![Explorer screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ViGEmBusExplorer.png)
 5. Open the start menu, search for **Duo Manager** and execute it.
 > ![Start Menu screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoManagerStartMenu.png)
 6. _Optional: Click on **Unlock Patreon Benefits** and follow the on-screen-instructions to unlock your Patreon benefits if you haven't done so yet._
+> ![Unlock Benefits Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/UnlockPatreonBenefitsButton.png)
 7. [Create your first instance](#creating-instances).
-8. For the initial set-up, make sure to toggle the instance's **Auto Start** setting.
+8. To make the initial set-up easier, toggle the instance's **Auto Start** setting.
 9. Click on the **Start** button in the left pane to start Duo.
 10. Navigate to your instance via the left pane.
 11. Wait for the **Pair New Client** button to light up, and click on it.
