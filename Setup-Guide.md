@@ -37,8 +37,11 @@ _If you're new to using Moonlight, now might be a good time to check their [Wiki
 1. Open the start menu, search for **Duo Manager** and execute it if you haven't already.
 > ![Start Menu screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoManagerStartMenu.png)
 2. Click on the **New** button in the left pane and follow the on-screen-instructions to create a new instance.
+> ![New Instance Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/NewInstanceButton.png)
 3. Choose a local user account from the **User Name** list.
+> ![User Name List screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/UserNameList.png)
 4. Enter the chosen user's password into the **Password** text box.
+> ![Password Box screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PasswordBox.png)
 5. _Optional: Adjust other instance parameters as needed._
 
 ## Sandboxing instances
