@@ -11,7 +11,7 @@ _Immediate display configuration, HDR and Sandbox support (Patreon-only) are onl
 2. Should your browser give you a warning message, choose to **Keep the file anyway**.
 3. Execute the downloaded file and follow the on-screen-instructions to finish installing it.
 > ![Explorer screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoExplorer.png)
-4. _Optional: Install **ViGEmBus** from **C:\Program Files\Duo\assets\sandbox\ViGEmBus_1.22.0_x64_x86_arm64.exe** for gamepad support._
+4. _Optional: Download and install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest) for gamepad support._
 > ![Explorer screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ViGEmBusExplorer.png)
 5. Open the start menu, search for **Duo Manager** and execute it.
 > ![Start Menu screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoManagerStartMenu.png)
