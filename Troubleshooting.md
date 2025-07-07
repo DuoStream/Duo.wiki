@@ -42,16 +42,18 @@ To solve this issue, find the offending group policy and alter it to fit Duo's r
 ### The graphic card drivers are broken
 Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
 
-### The instance is sandboxed but the Windows Sandbox installation is broken
-Duo uses the **Windows Sandbox** for sandboxing, which means that broken Windows Sandbox installs will also render sandboxed Duo instances broken.
+### The instance is sandboxed and this is the first start of the Sandbox
+On the first start of the Sandbox Duo might need a considerable amount of time to initialize the Sandbox image.
+
+How long depends on your internet connectivity, CPU core speed, available RAM, etc.
 
 ## My instance's display doesn't match my Moonlight settings
 This is a known remote display driver limitation on Windows 10, leaving you with two options:
 
-* You can either upgrade to Windows 11 23H2, which doesn't have this issue.
+* You can either upgrade to Windows 11 23H2+, which doesn't have this issue.
 * Or connect to your instance's Desktop via Moonlight, open the start menu, and **Sign Out** of your user profile.
 
-Doing so will restart the your instance, and its remote display driver, which, in turn, will apply your new display settings when it re-initializes.
+Doing so will restart your instance, and its remote display driver, which, in turn, will apply your new display settings when it re-initializes.
 
 ## Some of my games don't run in full-screen mode
 According to Microsoft MSDN this is intentional behavior for DirectX applications inside remote sessions, leaving us with three options:
@@ -69,8 +71,8 @@ To fix it, follow these steps:
 4. Tick the **Attempt to remove the driver for this device** checkbox.
 5. Click the **Uninstall** button.
 6. Repeat steps 3-5 until all instances of **Nefarius Virtual Gamepad Emulation Bus** are gone.
-7. Right-click the start menu, click on **Installed apps**, uninstall the **ViGEm Bus Driver**, and reboot your computer.
-8. Reinstall ViGEmBus. A copy of its installer can be found in **C:\Program Files\Duo\assets\sandbox**.
+7. Right-click the start menu, click on **Installed apps**, uninstall the **ViGEm Bus Driver**, if present, and reboot your computer.
+8. Restart the Duo service, which will re-install ViGEmBus for you.
 
 ## My sandboxed instances don't show up in Moonlight
 Sunshine and Moonlight find each other via mDNS, a protocol that can't be routed beyond subnet boundaries.
