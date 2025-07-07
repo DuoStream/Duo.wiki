@@ -74,6 +74,12 @@ To fix it, follow these steps:
 7. Right-click the start menu, click on **Installed apps**, uninstall the **ViGEm Bus Driver**, if present, and reboot your computer.
 8. Restart the Duo service, which will re-install ViGEmBus for you.
 
+## Steamworks doesn't work
+This is a known limitation of **Steam isolation**, see [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues#steamworks-doesnt-work) for more information.
+
+## Steam Input doesn't work (including Big Picture Mode navigation)
+This is a known limitation of **Steam isolation**, see see [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues#steam-input-doesnt-work-including-big-picture-mode-navigation) for more information.
+
 ## My sandboxed instances don't show up in Moonlight
 Sunshine and Moonlight find each other via mDNS, a protocol that can't be routed beyond subnet boundaries.
 
