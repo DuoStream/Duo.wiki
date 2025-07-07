@@ -42,14 +42,14 @@ Explicit gamepad isolation is only required for native instances.
 
 Therefore, if Duo detects that all configured instances are sandboxed, it will disable explicit gamepad isolation, as sandboxed instances are inherently isolated from the host machine.
 
-## Steamworks no longer works
+## Steamworks doesn't work
 This is a known limitation of Steam isolation.
 
 Steam's multi-user support is very rudimentary and doesn't include Steamworks support yet.
 
 A fix for this issue is in active development.
 
-## Steam Input no longer works (including Big Picture Mode navigation)
+## Steam Input doesn't work (including Big Picture Mode navigation)
 This is a known limitation of Steam isolation.
 
 Steam Input reads all of its Gamepad input from a session 0 helper service which fails because of the [Session ID property](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/devpkey-device-sessionid) set by Duo.
