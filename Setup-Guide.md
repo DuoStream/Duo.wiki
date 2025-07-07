@@ -55,21 +55,9 @@ This feature is particularly useful for dual-boxing certain games, enhancing gam
 The **Assigned RAM** can be changed to any value between 10% and 100% (memory overcommitment) under **Settings**.
 > ![Assigned RAM slider screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/AssignedRAMSlider.png)
 
-### Enabling Persistent Storage
-Sandboxed instances will, by default, reset on shutdown, unless the **Persistent Storage** option under **Settings** has been toggled on.
-> ![Persistent Storage Toggle screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PersistentStorageToggle.png)
-
-This setting is experimental and can result in loss of data after certain Windows Updates.
-
 ### Sharing folders
-By default, the instance user's Steam library, Epic Games library, and home folder will be accessible, allowing you to access your existing game library, documents and save games without the need for file duplication.
-
 Additional folders can be shared with the Sandbox by clicking on the **Manage Shared Folders** button under **Settings**.
 > ![Manage Shared Folders Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ManageSharedFoldersButton.png)
-
-### Customizing the sandbox environment further
-For further customization, you can place a PowerShell script named **customize.ps1** in **C:\Program Files\Duo\assets\sandbox** which will get executed during Sandbox initialization.
-> ![Explorer screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/CustomizeScriptExplorer.png)
 
 ## Using the Duo WebUI to start or stop instances
 By default Duo's WebUI listens on port **38299**, but this port can be changed under **Settings**.
