@@ -19,7 +19,7 @@ Duo uses a variety of Microsoft's own virtual device drivers to get things done.
 
 One of those drivers is Microsoft's remote audio driver, which, at the time of writing, only supports stereo audio.
 
-We're looking into potential alternatives, but for the time being this is the best Microsoft has on offer for remote sessions.
+We're [making progress](https://github.com/DuoStream/Duo/issues/382) unlocking surround sound support however.
 
 ## Only 4 XInput gamepads are supported (across all native sessions)
 This is a [limitation of XInput](https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput#multiple-controllers), which becomes especially apparent when mixed with multiple concurrent sessions because they share a common XInput device pool.
