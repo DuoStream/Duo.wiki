@@ -20,8 +20,7 @@ If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll
 The following benefits can be unlocked by logging in with a Patreon account that has contributed a total of $10 or more to [my campaign](https://patreon.com/blackseraph) over its lifetime:
 * Allows you to run as many Duo instances as your hardware can handle (in addition to the host's physical session)
 * Unlocks refresh rates up to 500Hz (limited only by what your hardware encoder can handle)
-* Unlocks HDR support (on Windows 11 23H2 or newer)
-* Unlocks Sandbox support (on Windows 11 23H2 or newer)
+* Unlocks HDR support
 
 ## Download Duo
 * [From GitHub](https://github.com/DuoStream/Duo/releases/latest)
