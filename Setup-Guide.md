@@ -49,7 +49,7 @@ It is suggested to bookmark the WebUI link on a companion device of choice for e
 ![WebUI screenshot](https://github.com/DuoStream/Duo/raw/main/Files/Wiki/Images/WebUI.png)
 
 ## Setting up HDR on the Steam Deck OLED
-_HDR is only available on Windows 11 23H2 or newer, with enabled Patreon benefits!_
+_HDR is only available with enabled Patreon benefits!_
 
 1. Ensure you've worked your way through the [Quick Setup Instructions](#quick-setup-instructions).
 2. Install the latest [Moonlight Flatpak](https://flathub.org/apps/com.moonlight_stream.Moonlight) on your Steam Deck OLED.
