@@ -42,11 +42,6 @@ To solve this issue, find the offending group policy and alter it to fit Duo's r
 ### The graphic card drivers are broken
 Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
 
-### The instance is sandboxed and this is the first start of the Sandbox
-On the first start of the Sandbox Duo might need a considerable amount of time to initialize the Sandbox image.
-
-How long depends on your internet connectivity, CPU core speed, available RAM, etc.
-
 ## My instance's display doesn't match my Moonlight settings
 This is a known remote display driver limitation on Windows 10, leaving you with two options:
 
@@ -79,17 +74,3 @@ This is a known limitation of **Steam isolation**, see [Known Issues](https://gi
 
 ## Steam Input doesn't work (including Big Picture Mode navigation)
 This is a known limitation of **Steam isolation**, see see [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues#steam-input-doesnt-work-including-big-picture-mode-navigation) for more information.
-
-## My sandboxed instances don't show up in Moonlight
-Sunshine and Moonlight find each other via mDNS, a protocol that can't be routed beyond subnet boundaries.
-
-This means that sandboxed instances need to be manually added to Moonlight to get picked up properly:
-
-1. Open **Duo Manager**.
-> ![Duo Manager Start Menu screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/DuoManagerStartMenu.png)
-2. Navigate to your instance.
-> ![Instance Navigation Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/InstanceNavigationButton.png)
-3. Click on your instance's **Pair New Client** button.
-> ![Pair New Client Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PairNewClientButton.png)
-4. Follow the on-screen instructions to pair with your sandboxed instance.
-> ![Pair Instructions screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/PairInstructions.png)
