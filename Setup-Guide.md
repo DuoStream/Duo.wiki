@@ -43,50 +43,6 @@ _If you're new to using Moonlight, now might be a good time to check their [Wiki
 5. _Optional: Adjust other instance parameters as needed._
 > ![Instance Settings screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/InstanceSettings.png)
 
-## Sandboxing instances
-If you've enabled Patreon benefits on Windows 11 version 23H2 or later, you'll notice a new instance setting called **Run in Sandbox**.
-> ![Run in Sandbox toggle screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/RunInSandboxToggle.png)
-
-Enabling this option will fully isolate the instance from your host system by running it within the [Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-overview).
-
-This feature is particularly useful for dual-boxing certain games, enhancing gamepad isolation, or granting less tech-savvy friends access to a gaming environment without the risk of them inadvertently affecting your host system.
-
-### Adjusting the amount of assigned RAM
-The **Assigned RAM** can be changed to any value between 10% and 100% (memory overcommitment) under **Settings**.
-> ![Assigned RAM slider screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/AssignedRAMSlider.png)
-
-### Restarting GPUs on Sandbox Shutdown
-Certain GPUs, especially muxed notebook GPUs, are prone to host monitor freezes upon Sandbox restarts.
-
-By toggling the **Restart GPUs on Shutdown** setting you can work around this issue by forcing a host GPU reset after every Sandbox shutdown.
-> ![Restart GPUs on Shutdown toggle screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/RestartGPUsOnShutdownToggle.png)
-
-### Sharing folders
-Additional folders can be shared with the Sandbox by clicking on the **Shared Folders** button under **Settings**.
-> ![Manage Shared Folders Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ManageSharedFoldersButton.png)
-
-### Forwarding ports
-Duo automatically forwards all the TCP and UDP ports it needs into the Sandbox.
-
-If you need to forward additional ports, you can do so by clicking the **Forwarded Ports** button under **Settings**.
-> ![Forward Ports Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ManageForwardedPortsButton.png)
-
-### Resetting the Sandbox
-If you ever find yourself in a situation where the Sandbox becomes unreachable, as can be the case after a failed Windows Update, you can reset it by clicking the **Reset Sandbox** button under **Settings**.
-> ![Reset Sandbox Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ResetSandboxButton.png)
-
-### Resetting the Zygote
-The Zygote is the template which the Sandbox is based on.
-
-It is, in essence, a snapshot of the Sandbox's operating system, which is created and cached during the very first Sandbox start to accelerate all future Sandbox (re-)generations.
-
-In rare cases, for example after a badly timed unexpected host system shutdown, this image can corrupt, resulting in failed Sandbox starts.
-
-Should you suspect a Zygote image corruption, you can reset it by clicking the **Reset Zygote** button under **Settings**, after which it will be implicitly re-generated upon the first attempted Sandbox start.
-> ![Reset Zygote Button screenshot](https://raw.githubusercontent.com/DuoStream/Duo/main/Files/Wiki/Images/ResetZygoteButton.png)
-
-Average users will, most likely, never need this button.
-
 ## Using the Duo WebUI to start or stop instances
 By default Duo's WebUI listens on port **38299**, but this port can be changed under **Settings**.
 
