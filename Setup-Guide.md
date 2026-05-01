@@ -1,10 +1,8 @@
 ## Minimum Host PC requirements
-* Windows 10 21H2
+* Windows 11 24H2
 
 ## Recommended Host PC requirements
-* Windows 11 23H2+
-
-_Immediate display configuration, HDR and Sandbox support (Patreon-only) are only available on Windows 11 23H2+!_
+* Windows 11 25H2+
 
 ## Quick Setup Instructions
 1. Download Duo, either from [GitHub](https://github.com/DuoStream/Duo/releases/latest) or [Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993).
