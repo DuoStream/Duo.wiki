@@ -9,7 +9,6 @@ Here's a list of activities undertaken by Duo that might trigger suspicion from 
 - It patches **IddCx.dll** & **RdpIdd.dll** (in RAM) to enable the capture of uncompressed SwapChain frames from remote terminal sessions
 - It initiates headless localhost RDP connections to prompt **termsrv.dll** to create new remote terminal sessions
 - It disables the **BluetoothUserService** of spawned sessions to prevent unwanted Bluetooth stack resets
-- It sandboxes Steam's CEF cache and global objects to allow for multiple instances of Steam to co-exist
 - It reads instance configuration data from the registry
 
 There really isn't much that can be done about it either with the ever-moving goalpost of heuristic Antivirus software.
@@ -24,8 +23,6 @@ We're [making progress](https://github.com/DuoStream/Duo/issues/382) unlocking s
 ## Only 4 XInput gamepads are supported (across all native sessions)
 This is a [limitation of XInput](https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput#multiple-controllers), which becomes especially apparent when mixed with multiple concurrent sessions because they share a common XInput device pool.
 
-Instances that have the **Run in Sandbox** option checked get their own XInput device pool, allowing access to an additional pool of 4 XInput gamepads if necessary.
-
 ## Host-connected gamepads may bleed across native sessions or not function at all
 Duo's gamepad isolation mechanism leverages a sparsely documented Windows device property to confine devices to their respective sessions. The process involves:
 1. Identifying the device's HID input device node.
@@ -36,11 +33,6 @@ Duo's gamepad isolation mechanism leverages a sparsely documented Windows device
 This method is effective for most devices except XInput gamepads, which cannot be disabled in software without rebooting the host system. Consequently, re-enumeration of these devices is impossible without physically disconnecting and reconnecting them.
 
 From a user perspective, this means the gamepad remains visible to processes that were initiated before the device was connected to the host. Processes started after the device connection will not detect the gamepad, functioning as intended.
-
-### Gamepad isolation in sandboxed instances
-Explicit gamepad isolation is only required for native instances.
-
-Therefore, if Duo detects that all configured instances are sandboxed, it will disable explicit gamepad isolation, as sandboxed instances are inherently isolated from the host machine.
 
 ## Steamworks doesn't work
 This is a known limitation of **Steam isolation**.
