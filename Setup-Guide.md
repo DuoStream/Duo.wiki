@@ -1,5 +1,5 @@
 ## Minimum Host PC requirements
-* Windows 11 24H2
+* Windows 11 24H2 – no support for versions that have officially reached end of life
 
 ## Recommended Host PC requirements
 * Windows 11 25H2+
