@@ -42,35 +42,11 @@ To solve this issue, find the offending group policy and alter it to fit Duo's r
 ### The graphic card drivers are broken
 Outdated or corrupted graphic card drivers can cause a range of adapter or encoder related errors that can prevent instances from firing up.
 
-## My instance's display doesn't match my Moonlight settings
-This is a known remote display driver limitation on Windows 10, leaving you with two options:
-
-* You can either upgrade to Windows 11 23H2+, which doesn't have this issue.
-* Or connect to your instance's Desktop via Moonlight, open the start menu, and **Sign Out** of your user profile.
-
-Doing so will restart your instance, and its remote display driver, which, in turn, will apply your new display settings when it re-initializes.
-
 ## Some of my games don't run in full-screen mode
 According to Microsoft MSDN this is intentional behavior for DirectX applications inside remote sessions, leaving us with three options:
 * Run the game in borderless windowed mode (if available).
 * Run the game in exclusive full-screen mode by translating DirectX to Vulkan via [DXVK](https://github.com/doitsujin/dxvk).
 * Run the game in windowed mode and use [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming) to remove the window frame.
 
-## Gamepad input affects all instances
-This issue is usually caused by a faulty ViGEmBus installation.
-
-To fix it, follow these steps:
-1. Open the start menu, search for **Device Manager**, and execute it.
-2. Unfold the **System devices** node by clicking on the small arrow to the left of it.
-3. Right-click the **Nefarius Virtual Gamepad Emulation Bus** node and click on **Uninstall device**.
-4. Tick the **Attempt to remove the driver for this device** checkbox.
-5. Click the **Uninstall** button.
-6. Repeat steps 3-5 until all instances of **Nefarius Virtual Gamepad Emulation Bus** are gone.
-7. Right-click the start menu, click on **Installed apps**, uninstall the **ViGEm Bus Driver**, if present, and reboot your computer.
-8. Restart the Duo service, which will re-install ViGEmBus for you.
-
 ## Steamworks doesn't work
 This is a known limitation of **Steam isolation**, see [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues#steamworks-doesnt-work) for more information.
-
-## Steam Input doesn't work (including Big Picture Mode navigation)
-This is a known limitation of **Steam isolation**, see see [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues#steam-input-doesnt-work-including-big-picture-mode-navigation) for more information.
