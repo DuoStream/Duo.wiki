@@ -40,10 +40,3 @@ This is a known limitation of **Steam isolation**.
 Steam's multi-user support is very rudimentary and doesn't include Steamworks support yet.
 
 A fix for this issue is in active development.
-
-## Steam Input doesn't work (including Big Picture Mode navigation)
-This is a known limitation of **Steam isolation**.
-
-Steam Input reads all of its Gamepad input from a session 0 helper service which fails because of the [Session ID property](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/devpkey-device-sessionid) set by Duo.
-
-A fix for this issue is in active development.
