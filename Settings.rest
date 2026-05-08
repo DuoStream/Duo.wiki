@@ -32,10 +32,10 @@ Isolate Steam
 Web User Interface Settings
 ---------------------------
 
-You can control Duo remotely via the Web User Interface, by navigating your web browser to http://localhost:38299 (default settings).
+You can control Duo remotely via the Web User Interface, by navigating your web browser to http://localhost:38299 (default settings, replace ``localhost`` with the name of your computer).
 
 Web User Interface Port
-  Only change this port if there is a conflict with another network service on your computer.
+  Only change the port if there is a conflict with another network service on your computer.
   
 Log Settings
 ------------
