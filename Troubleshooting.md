@@ -47,6 +47,3 @@ According to Microsoft MSDN this is intentional behavior for DirectX application
 * Run the game in borderless windowed mode (if available).
 * Run the game in exclusive full-screen mode by translating DirectX to Vulkan via [DXVK](https://github.com/doitsujin/dxvk).
 * Run the game in windowed mode and use [Borderless Gaming](https://github.com/Codeusa/Borderless-Gaming) to remove the window frame.
-
-## Steamworks doesn't work
-This is a known limitation of **Steam isolation**, see [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues#steamworks-doesnt-work) for more information.
