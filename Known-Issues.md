@@ -36,6 +36,6 @@ This method is effective for most devices except XInput gamepads, which cannot b
 
 From a user perspective, this means the gamepad remains visible to processes that were initiated before the device was connected to the host. Processes started after the device connection will not detect the gamepad, functioning as intended.
 
-### DualSense controllers are currently not supported remotely
+### DualShock 4 controllers are currently not supported remotely
 
-After removing the deprecated [ViGEmBus](https://github.com/nefarius/ViGEmBus) as a dependency, we naturally lost support for remote DualSense controllers, as there is currently no other way to emulate these. However, there is a solution to this being actively developed.
+After removing the deprecated [ViGEmBus](https://github.com/nefarius/ViGEmBus) as a dependency, we naturally lost support for remote DualShock 4 controllers, as there is currently no ready to use library available to emulate these. However, there is a solution to this being actively developed.
