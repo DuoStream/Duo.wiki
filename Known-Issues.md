@@ -20,10 +20,12 @@ One of those drivers is Microsoft's remote audio driver, which, at the time of w
 
 We're [making progress](https://github.com/DuoStream/Duo/issues/382) unlocking surround sound support however.
 
-## Only 4 XInput gamepads are supported (across all native sessions)
+## Gamepad limitations
+
+### Only 4 XInput gamepads are supported (across all native sessions)
 This is a [limitation of XInput](https://learn.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput#multiple-controllers), which becomes especially apparent when mixed with multiple concurrent sessions because they share a common XInput device pool.
 
-## Host-connected gamepads may bleed across native sessions or not function at all
+### Host-connected gamepads may bleed across native sessions or not function at all
 Duo's gamepad isolation mechanism leverages a sparsely documented Windows device property to confine devices to their respective sessions. The process involves:
 1. Identifying the device's HID input device node.
 2. Locating all device nodes within the same device container group.
@@ -33,3 +35,7 @@ Duo's gamepad isolation mechanism leverages a sparsely documented Windows device
 This method is effective for most devices except XInput gamepads, which cannot be disabled in software without rebooting the host system. Consequently, re-enumeration of these devices is impossible without physically disconnecting and reconnecting them.
 
 From a user perspective, this means the gamepad remains visible to processes that were initiated before the device was connected to the host. Processes started after the device connection will not detect the gamepad, functioning as intended.
+
+### DualSense controllers are currently not supported remotely
+
+After removing the deprecated [ViGEmBus](https://github.com/nefarius/ViGEmBus) as a dependency, we naturally lost support for remote DualSense controllers, as there is currently no other way to emulate these. However, there is a solution to this being actively developed.
