@@ -33,10 +33,3 @@ Duo's gamepad isolation mechanism leverages a sparsely documented Windows device
 This method is effective for most devices except XInput gamepads, which cannot be disabled in software without rebooting the host system. Consequently, re-enumeration of these devices is impossible without physically disconnecting and reconnecting them.
 
 From a user perspective, this means the gamepad remains visible to processes that were initiated before the device was connected to the host. Processes started after the device connection will not detect the gamepad, functioning as intended.
-
-## Steamworks doesn't work
-This is a known limitation of **Steam isolation**.
-
-Steam's multi-user support is very rudimentary and doesn't include Steamworks support yet.
-
-A fix for this issue is in active development.
