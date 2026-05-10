@@ -1,6 +1,8 @@
 ## Minimum Host PC requirements
 * Windows 11 24H2 – no support for versions that have officially reached end of life
 
+If it seems that you are stuck on an unsupported version of Windows, try to use the [Installation Assistant](https://www.microsoft.com/en-us/download/details.aspx?id=108398) to coax your system into upgrading.
+
 ## Recommended Host PC requirements
 * Windows 11 25H2+
 
